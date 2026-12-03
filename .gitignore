@@ -1,0 +1,22 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
